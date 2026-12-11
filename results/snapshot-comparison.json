@@ -1,0 +1,126 @@
+{
+  "groups": [
+    {
+      "stack_size": 1,
+      "stacks": 2178,
+      "with_median_hw3": 122,
+      "with_median_now": 270
+    },
+    {
+      "stack_size": 2,
+      "stacks": 28430,
+      "with_median_hw3": 602,
+      "with_median_now": 1806
+    },
+    {
+      "stack_size": 3,
+      "stacks": 174582,
+      "with_median_hw3": 1214,
+      "with_median_now": 5554
+    }
+  ],
+  "examples": [
+    {
+      "stack_size": 1,
+      "skill_1": "soap",
+      "skill_2": null,
+      "skill_3": null,
+      "vacancies": 109,
+      "salary_vacancies": 20,
+      "hw3": null,
+      "current": 244300.0,
+      "rank": 1
+    },
+    {
+      "stack_size": 1,
+      "skill_1": "планирование карьеры",
+      "skill_2": null,
+      "skill_3": null,
+      "vacancies": 73,
+      "salary_vacancies": 24,
+      "hw3": null,
+      "current": 110000.0,
+      "rank": 2
+    },
+    {
+      "stack_size": 1,
+      "skill_1": "анализ кода",
+      "skill_2": null,
+      "skill_3": null,
+      "vacancies": 64,
+      "salary_vacancies": 27,
+      "hw3": null,
+      "current": 180000.0,
+      "rank": 3
+    },
+    {
+      "stack_size": 2,
+      "skill_1": "1с программирование",
+      "skill_2": "soap",
+      "skill_3": null,
+      "vacancies": 86,
+      "salary_vacancies": 15,
+      "hw3": null,
+      "current": 200100.0,
+      "rank": 1
+    },
+    {
+      "stack_size": 2,
+      "skill_1": "1с: предприятие 8",
+      "skill_2": "git",
+      "skill_3": null,
+      "vacancies": 84,
+      "salary_vacancies": 27,
+      "hw3": null,
+      "current": 250000.0,
+      "rank": 2
+    },
+    {
+      "stack_size": 2,
+      "skill_1": "1c: предприятие",
+      "skill_2": "erp",
+      "skill_3": null,
+      "vacancies": 73,
+      "salary_vacancies": 18,
+      "hw3": null,
+      "current": 150000.0,
+      "rank": 3
+    },
+    {
+      "stack_size": 3,
+      "skill_1": "1с программирование",
+      "skill_2": "1с: предприятие 8",
+      "skill_3": "git",
+      "vacancies": 79,
+      "salary_vacancies": 25,
+      "hw3": null,
+      "current": 252300.0,
+      "rank": 1
+    },
+    {
+      "stack_size": 3,
+      "skill_1": "1c: erp",
+      "skill_2": "1с программирование",
+      "skill_3": "обновление конфигурации 1с",
+      "vacancies": 72,
+      "salary_vacancies": 29,
+      "hw3": null,
+      "current": 200000.0,
+      "rank": 2
+    },
+    {
+      "stack_size": 3,
+      "skill_1": "1c: предприятие",
+      "skill_2": "1с программирование",
+      "skill_3": "erp-системы на базе 1с",
+      "vacancies": 71,
+      "salary_vacancies": 28,
+      "hw3": null,
+      "current": 150000.0,
+      "rank": 3
+    }
+  ],
+  "changed_old_medians": 0,
+  "count_changes": 0,
+  "keys_changed": 0
+}

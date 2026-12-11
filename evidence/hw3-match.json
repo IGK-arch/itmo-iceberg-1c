@@ -1,0 +1,17 @@
+{
+  "1": {
+    "stacks": 2178,
+    "occurrences": 64471,
+    "sha256": "520f2635bffd4b6941aeef59f5dd2192b489c5270f3fcc13c6bc4ebaca68998b"
+  },
+  "2": {
+    "stacks": 28430,
+    "occurrences": 214983,
+    "sha256": "395e69c74e4515b36b765932f41aef0c5767d04ce67cc7646068a535bbc47b15"
+  },
+  "3": {
+    "stacks": 174582,
+    "occurrences": 632469,
+    "sha256": "f4beae166db0c2fdb2ee40ad644d6450f9114953a42fdbf43dda8bd6d3af4732"
+  }
+}

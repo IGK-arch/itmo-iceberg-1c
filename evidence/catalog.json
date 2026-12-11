@@ -1,0 +1,17 @@
+[
+  {
+    "namespace": "bronze",
+    "table": "vacancies",
+    "metadata": "s3://itmo-j3312-lakehouse/lab6/bronze/vacancies/metadata/00029-dc2b6011-f766-427b-aa2d-ec1e6ea4fb86.metadata.json"
+  },
+  {
+    "namespace": "gold",
+    "table": "skill_salary",
+    "metadata": "s3://itmo-j3312-lakehouse/lab6/gold/skill_salary/metadata/00003-bae3782e-4dc5-41dc-b13d-15cbad8912a3.metadata.json"
+  },
+  {
+    "namespace": "silver",
+    "table": "vacancies_1c",
+    "metadata": "s3://itmo-j3312-lakehouse/lab6/silver/vacancies_1c/metadata/00002-5a561081-6911-44af-a3a8-235d33085da9.metadata.json"
+  }
+]

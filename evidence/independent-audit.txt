@@ -1,0 +1,6 @@
+Bronze rows: 229388 | Silver rows: 18164 | distinct stacks: 205190
+Salary status: {'missing': 7200, 'ok': 10952, 'outside_range': 9, 'unknown_gross': 3} | earlier snapshot dates: 2097 | months: 10
+Size 1: 122 medians at 30, 270 at 10
+Size 2: 602 medians at 30, 1,806 at 10
+Size 3: 1,214 medians at 30, 5,554 at 10
+Independent recomputation matched monthly partitions, salary coverage, all 30 leaders and both snapshot summaries.

@@ -1,0 +1,174 @@
+{
+  "tag": "hw3",
+  "tagged": 2077857879703160539,
+  "current": 5126327590185730028,
+  "snapshots": [
+    {
+      "committed_at": "2026-12-11T11:09:29.471000",
+      "snapshot_id": 2077857879703160539,
+      "parent_id": null,
+      "operation": "append",
+      "manifest_list": "s3://itmo-j3312-lakehouse/lab6/gold/skill_salary/metadata/snap-2077857879703160539-0-d51eb22e-6ba7-413c-be9e-19a852c36c93.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "801100"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "205190"
+        ],
+        [
+          "min-salary-observations",
+          "30"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "205190"
+        ],
+        [
+          "total-files-size",
+          "801100"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-11T11:09:39.791000",
+      "snapshot_id": 3808543209968114197,
+      "parent_id": 2077857879703160539,
+      "operation": "delete",
+      "manifest_list": "s3://itmo-j3312-lakehouse/lab6/gold/skill_salary/metadata/snap-3808543209968114197-0-5f395143-804d-470b-95a1-f3b5896c0e9f.avro",
+      "summary": [
+        [
+          "removed-files-size",
+          "801100"
+        ],
+        [
+          "deleted-data-files",
+          "1"
+        ],
+        [
+          "deleted-records",
+          "205190"
+        ],
+        [
+          "min-salary-observations",
+          "10"
+        ],
+        [
+          "total-data-files",
+          "0"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "0"
+        ],
+        [
+          "total-files-size",
+          "0"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-11T11:09:41.622000",
+      "snapshot_id": 5126327590185730028,
+      "parent_id": 3808543209968114197,
+      "operation": "append",
+      "manifest_list": "s3://itmo-j3312-lakehouse/lab6/gold/skill_salary/metadata/snap-5126327590185730028-0-86a956d8-f968-4e0d-8d34-0dc00f8f0b13.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "813675"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "205190"
+        ],
+        [
+          "min-salary-observations",
+          "10"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "205190"
+        ],
+        [
+          "total-files-size",
+          "813675"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "history": [
+    {
+      "made_current_at": "2026-12-11T11:09:29.471000",
+      "snapshot_id": 2077857879703160539,
+      "parent_id": null,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-11T11:09:39.791000",
+      "snapshot_id": 3808543209968114197,
+      "parent_id": 2077857879703160539,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-11T11:09:41.622000",
+      "snapshot_id": 5126327590185730028,
+      "parent_id": 3808543209968114197,
+      "is_current_ancestor": true
+    }
+  ]
+}

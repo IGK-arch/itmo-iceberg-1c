@@ -1,0 +1,40 @@
+bronze: 8000 rows written
+bronze: 16000 rows written
+bronze: 24000 rows written
+bronze: 32000 rows written
+bronze: 40000 rows written
+bronze: 48000 rows written
+bronze: 56000 rows written
+bronze: 64000 rows written
+bronze: 72000 rows written
+bronze: 80000 rows written
+bronze: 88000 rows written
+bronze: 96000 rows written
+bronze: 104000 rows written
+bronze: 112000 rows written
+bronze: 120000 rows written
+bronze: 128000 rows written
+bronze: 136000 rows written
+bronze: 144000 rows written
+bronze: 152000 rows written
+bronze: 160000 rows written
+bronze: 168000 rows written
+bronze: 176000 rows written
+bronze: 184000 rows written
+bronze: 192000 rows written
+bronze: 200000 rows written
+bronze: 208000 rows written
+bronze: 216000 rows written
+bronze: 224000 rows written
+bronze: 229388 rows written
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/11 14:08:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/11 14:08:18 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+PySpark 3.5.8 local[4]; PyIceberg 0.10.0
+silver: 18164 rows, 10 month partitions
+hw3 control: 30/30 frequencies and salary statistics; 3/3 whole frequency CSV hashes
+gold: threshold 30 tagged hw3, current threshold 10
+{'stack_size': 1, 'stacks': 2178, 'with_median_hw3': 122, 'with_median_now': 270}
+{'stack_size': 2, 'stacks': 28430, 'with_median_hw3': 602, 'with_median_now': 1806}
+{'stack_size': 3, 'stacks': 174582, 'with_median_hw3': 1214, 'with_median_now': 5554}

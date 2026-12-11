@@ -1,0 +1,4 @@
+Archived 27 objects plus the Silver and Gold SQLite catalog.
+Silver: 18,164 rows in 10 month partitions.
+Gold hw3: 205,190 stacks, 1,938 with salary median.
+Gold main: 205,190 stacks, 7,630 with salary median.

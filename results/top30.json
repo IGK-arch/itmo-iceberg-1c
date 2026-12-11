@@ -1,0 +1,482 @@
+[
+  {
+    "skills": [
+      "1с программирование"
+    ],
+    "size": 1,
+    "vacancies": 9299,
+    "rank": 1,
+    "salary_vacancies": 4107,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 4107,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 5904,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с: предприятие 8"
+    ],
+    "size": 1,
+    "vacancies": 4762,
+    "rank": 2,
+    "salary_vacancies": 2295,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 2295,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 3292,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с: бухгалтерия"
+    ],
+    "size": 1,
+    "vacancies": 3168,
+    "rank": 3,
+    "salary_vacancies": 1487,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1487,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 2075,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с: управление торговлей"
+    ],
+    "size": 1,
+    "vacancies": 2829,
+    "rank": 4,
+    "salary_vacancies": 1489,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1489,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 2015,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "обновление конфигурации 1с"
+    ],
+    "size": 1,
+    "vacancies": 2457,
+    "rank": 5,
+    "salary_vacancies": 1151,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1151,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1603,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "erp-системы на базе 1с"
+    ],
+    "size": 1,
+    "vacancies": 2287,
+    "rank": 6,
+    "salary_vacancies": 823,
+    "median_salary": 180000.0,
+    "spark_hw3_vacancies": 823,
+    "spark_hw3_median": 180000.0,
+    "new_salary_vacancies": 1233,
+    "median_at_30": 165300.0,
+    "median_at_10": 165300.0
+  },
+  {
+    "skills": [
+      "1с: зарплата и управление персоналом"
+    ],
+    "size": 1,
+    "vacancies": 2181,
+    "rank": 7,
+    "salary_vacancies": 953,
+    "median_salary": 160000.0,
+    "spark_hw3_vacancies": 953,
+    "spark_hw3_median": 160000.0,
+    "new_salary_vacancies": 1359,
+    "median_at_30": 160000.0,
+    "median_at_10": 160000.0
+  },
+  {
+    "skills": [
+      "1с: документооборот"
+    ],
+    "size": 1,
+    "vacancies": 2012,
+    "rank": 8,
+    "salary_vacancies": 889,
+    "median_salary": 155000.0,
+    "spark_hw3_vacancies": 889,
+    "spark_hw3_median": 155000.0,
+    "new_salary_vacancies": 1317,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "создание конфигурации 1с"
+    ],
+    "size": 1,
+    "vacancies": 1572,
+    "rank": 9,
+    "salary_vacancies": 729,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 729,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1072,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с: управление производственным предприятием"
+    ],
+    "size": 1,
+    "vacancies": 1321,
+    "rank": 10,
+    "salary_vacancies": 545,
+    "median_salary": 155000.0,
+    "spark_hw3_vacancies": 545,
+    "spark_hw3_median": 155000.0,
+    "new_salary_vacancies": 818,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: предприятие 8"
+    ],
+    "size": 2,
+    "vacancies": 4015,
+    "rank": 1,
+    "salary_vacancies": 1985,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1985,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 2815,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: бухгалтерия"
+    ],
+    "size": 2,
+    "vacancies": 2561,
+    "rank": 2,
+    "salary_vacancies": 1230,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1230,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1727,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: управление торговлей"
+    ],
+    "size": 2,
+    "vacancies": 2264,
+    "rank": 3,
+    "salary_vacancies": 1208,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1208,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1661,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "обновление конфигурации 1с"
+    ],
+    "size": 2,
+    "vacancies": 2186,
+    "rank": 4,
+    "salary_vacancies": 1038,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 1038,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1437,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "erp-системы на базе 1с"
+    ],
+    "size": 2,
+    "vacancies": 1867,
+    "rank": 5,
+    "salary_vacancies": 705,
+    "median_salary": 180000.0,
+    "spark_hw3_vacancies": 705,
+    "spark_hw3_median": 180000.0,
+    "new_salary_vacancies": 1041,
+    "median_at_30": 168000.0,
+    "median_at_10": 168000.0
+  },
+  {
+    "skills": [
+      "1с: бухгалтерия",
+      "1с: предприятие 8"
+    ],
+    "size": 2,
+    "vacancies": 1741,
+    "rank": 6,
+    "salary_vacancies": 899,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 899,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1246,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: документооборот"
+    ],
+    "size": 2,
+    "vacancies": 1650,
+    "rank": 7,
+    "salary_vacancies": 713,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 713,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1086,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: зарплата и управление персоналом"
+    ],
+    "size": 2,
+    "vacancies": 1608,
+    "rank": 8,
+    "salary_vacancies": 741,
+    "median_salary": 160000.0,
+    "spark_hw3_vacancies": 741,
+    "spark_hw3_median": 160000.0,
+    "new_salary_vacancies": 1052,
+    "median_at_30": 156600.0,
+    "median_at_10": 156600.0
+  },
+  {
+    "skills": [
+      "1с: предприятие 8",
+      "1с: управление торговлей"
+    ],
+    "size": 2,
+    "vacancies": 1487,
+    "rank": 9,
+    "salary_vacancies": 828,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 828,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1142,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "создание конфигурации 1с"
+    ],
+    "size": 2,
+    "vacancies": 1443,
+    "rank": 10,
+    "salary_vacancies": 669,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 669,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 988,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: бухгалтерия",
+      "1с: предприятие 8"
+    ],
+    "size": 3,
+    "vacancies": 1456,
+    "rank": 1,
+    "salary_vacancies": 760,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 760,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1067,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: предприятие 8",
+      "1с: управление торговлей"
+    ],
+    "size": 3,
+    "vacancies": 1296,
+    "rank": 2,
+    "salary_vacancies": 717,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 717,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 1008,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: предприятие 8",
+      "обновление конфигурации 1с"
+    ],
+    "size": 3,
+    "vacancies": 1237,
+    "rank": 3,
+    "salary_vacancies": 628,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 628,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 890,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: бухгалтерия",
+      "1с: управление торговлей"
+    ],
+    "size": 3,
+    "vacancies": 1021,
+    "rank": 4,
+    "salary_vacancies": 555,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 555,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 774,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: документооборот",
+      "1с: предприятие 8"
+    ],
+    "size": 3,
+    "vacancies": 961,
+    "rank": 5,
+    "salary_vacancies": 458,
+    "median_salary": 155000.0,
+    "spark_hw3_vacancies": 458,
+    "spark_hw3_median": 155000.0,
+    "new_salary_vacancies": 674,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: бухгалтерия",
+      "обновление конфигурации 1с"
+    ],
+    "size": 3,
+    "vacancies": 896,
+    "rank": 6,
+    "salary_vacancies": 432,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 432,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 624,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: бухгалтерия",
+      "1с: зарплата и управление персоналом"
+    ],
+    "size": 3,
+    "vacancies": 895,
+    "rank": 7,
+    "salary_vacancies": 465,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 465,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 642,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: предприятие 8",
+      "erp-системы на базе 1с"
+    ],
+    "size": 3,
+    "vacancies": 874,
+    "rank": 8,
+    "salary_vacancies": 343,
+    "median_salary": 180000.0,
+    "spark_hw3_vacancies": 343,
+    "spark_hw3_median": 180000.0,
+    "new_salary_vacancies": 567,
+    "median_at_30": 165000.0,
+    "median_at_10": 165000.0
+  },
+  {
+    "skills": [
+      "1с программирование",
+      "1с: зарплата и управление персоналом",
+      "1с: предприятие 8"
+    ],
+    "size": 3,
+    "vacancies": 854,
+    "rank": 9,
+    "salary_vacancies": 420,
+    "median_salary": 160000.0,
+    "spark_hw3_vacancies": 420,
+    "spark_hw3_median": 160000.0,
+    "new_salary_vacancies": 602,
+    "median_at_30": 156600.0,
+    "median_at_10": 156600.0
+  },
+  {
+    "skills": [
+      "1с: бухгалтерия",
+      "1с: предприятие 8",
+      "1с: управление торговлей"
+    ],
+    "size": 3,
+    "vacancies": 784,
+    "rank": 10,
+    "salary_vacancies": 445,
+    "median_salary": 150000.0,
+    "spark_hw3_vacancies": 445,
+    "spark_hw3_median": 150000.0,
+    "new_salary_vacancies": 607,
+    "median_at_30": 150000.0,
+    "median_at_10": 150000.0
+  }
+]

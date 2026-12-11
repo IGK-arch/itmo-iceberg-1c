@@ -1,0 +1,134 @@
+{
+  "rows": 18164,
+  "qa_missing_key": 0,
+  "qa_date": 0,
+  "qa_snapshot_date": 2097,
+  "qa_skills": 0,
+  "qa_duplicate": 0,
+  "qa_bad_bounds": 0,
+  "salary_status": {
+    "missing": 7200,
+    "unknown_gross": 3,
+    "ok": 10952,
+    "outside_range": 9
+  },
+  "empty_skills": 6322,
+  "salary_accepted": [
+    {
+      "currency": "BYR",
+      "gross": false,
+      "rows": 6
+    },
+    {
+      "currency": "BYR",
+      "gross": true,
+      "rows": 2
+    },
+    {
+      "currency": "KZT",
+      "gross": false,
+      "rows": 1
+    },
+    {
+      "currency": "KZT",
+      "gross": true,
+      "rows": 4
+    },
+    {
+      "currency": "RUR",
+      "gross": false,
+      "rows": 7587
+    },
+    {
+      "currency": "RUR",
+      "gross": true,
+      "rows": 3345
+    },
+    {
+      "currency": "USD",
+      "gross": false,
+      "rows": 5
+    },
+    {
+      "currency": "USD",
+      "gross": true,
+      "rows": 2
+    }
+  ],
+  "ids_sha256": "ce286c888c97673cdb42b671a9593f3e73181eb6c56f1e16fed6fa9f2bf8fe2a",
+  "as_of": "2026-12-11",
+  "partition_spec": "[\n  1000: published_month: month(5)\n]",
+  "rows_in_iceberg": 18164,
+  "partitions": [
+    {
+      "partition": {
+        "published_month": 652
+      },
+      "record_count": 1446,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 653
+      },
+      "record_count": 1188,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 654
+      },
+      "record_count": 1933,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 655
+      },
+      "record_count": 3112,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 656
+      },
+      "record_count": 2433,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 649
+      },
+      "record_count": 2133,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 650
+      },
+      "record_count": 2549,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 648
+      },
+      "record_count": 1178,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 651
+      },
+      "record_count": 910,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_month": 647
+      },
+      "record_count": 1282,
+      "file_count": 1
+    }
+  ]
+}
